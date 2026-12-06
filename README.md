@@ -2,7 +2,7 @@
 
 Software developer in Östersund, Sweden. I graduated in June 2026 with a BSc in Computer Engineering from Mid Sweden University (Software Engineering programme).
 
-Java is my strongest language. I have also used Python in several courses, and I build my own projects with TypeScript and React. I am especially interested in software testing and quality.
+Java is my strongest language. I have also used Python in several courses, and I build my own projects with TypeScript and React. I am especially interested in AI and language models.
 
 ## Projects
 
