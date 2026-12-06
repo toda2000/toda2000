@@ -1,28 +1,24 @@
-# Hi, I'm Tobias 👋
+# Tobias Danielsson
 
-Software developer and AI enthusiast based in Sweden. Graduating with a Bachelor of Computer Science in June 2026.
+Software developer in Östersund, Sweden. I graduated in June 2026 with a BSc in Computer Engineering from Mid Sweden University (Software Engineering programme).
 
-I build agents, integrations, and full-stack tools that turn AI capability into something teams can actually use. I also run [Smartare med AI](https://smartmedai.se) — a consultancy helping people and companies find the right use of AI, not just the loudest one.
+Java is my strongest language. I have also used Python in several courses, and I build my own projects with TypeScript and React. I am especially interested in software testing and quality.
 
----
+## Projects
 
-### Things I work with
+**[HejHola](https://github.com/toda2000/hejhola)** · [live demo](https://hejhola.netlify.app/?demo=es)<br>
+A Swedish–Spanish language studio for two learners: vocabulary training with spaced repetition, illustrated stories and live voice practice. React, TypeScript and Supabase, with tests and the build running in GitHub Actions. Built with AI coding tools.
 
-`Java` `Python` `JavaScript` `React` `n8n` `Git`  
-LLM pipelines · AI agents · full-stack web · workflow automation
+## From my studies
 
----
+- **Automated testing (group project):** JUnit 4 tests for the data structures IntArray and Queue in the Java framework libGDX, evaluated with code coverage (JaCoCo) and mutation testing (PIT).
+- **Octi game agent (course project):** a Java agent that uses minimax, alpha-beta pruning and iterative deepening.
+- **Bachelor's thesis, spring 2026:** *Temporal Bias in LLM-Generated JavaScript*, a study with a co-author of outdated JavaScript patterns in code from four language models.
 
-### Projects
+## Tools
 
-**[cvanalyzer](https://github.com/toda2000)** — AI-powered résumé scanner. Upload your CV, paste a job description, get a match score and rewritten bullet points. Built with Python, React, and a tuned LLM pipeline.
+`Java` `Python` `TypeScript` `JavaScript` `React` `JUnit` `Git` `Linux` `PostgreSQL`
 
-**Smartare med AI** — Consultancy helping individuals and companies find the right place for AI in their workflow. [smartmedai.se](https://smartmedai.se)
+## Contact
 
-**FrictionFinder** — Discord-native AI agent orchestrated with n8n and a local LLM. Identifies workflow friction and surfaces it where the team already lives.
-
----
-
-### Get in touch
-
-[LinkedIn](https://www.linkedin.com/in/tobias-danielsson/) · tobias@smartmedai.se
+[LinkedIn](https://www.linkedin.com/in/tobias-danielsson/)
